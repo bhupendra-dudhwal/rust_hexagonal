@@ -1,0 +1,29 @@
+[server]
+host = "0.0.0.0"
+port = 8081
+
+[logging]
+level = "info"
+
+[kafka]
+broker = ["localhost:9092"]
+group_id = ""
+
+[cassandra]
+hosts = ["localhost:9042"]
+keyspace = ""
+
+[redis]
+url = ""
+
+[keydb]
+url = ""
+
+[http_client]
+connect_timeout_secs = 3
+request_timeout_secs = 10
+pool_idle_timeout_secs = 90
+max_idle_per_hosts = 100
+
+[observability]
+prometheus_enabled = false
